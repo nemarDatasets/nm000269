@@ -51,3 +51,7 @@ This BIDS-formatted dataset was converted from the original data using the
 [MOABB](https://moabb.neurotechx.com/) pipeline and re-hosted on
 [NEMAR](https://nemar.org/) as part of the MOABB benchmark collection.
 The original data and license terms apply — see `dataset_description.json` for details.
+
+## Version 1.1.0 (2026-12-20)
+
+Rebuilt BIDS recordings in lossless IEEE-754 float32 BrainVision (`.vhdr`/`.vmrk`/`.eeg`) format using MOABB develop (`11005f45`): Rebuilt all EEG recordings from source files in lossless float32 BrainVision format with exact sample counts. Existing `sourcedata/` files and `participants.tsv` entries are preserved; prior v1.0.5 `*_scans.tsv` tables are archived under `sourcedata/scans-1.0.5/`.

@@ -22,6 +22,12 @@
 	},
 	"Description": "Event annotations for p300 task (NonTarget, Target).",
 	"StimulusPresentation": {
+		"SoftwareName": "BCI2000",
+		"StimulusType": "character matrix flash",
+		"StimulusModalities": [
+			"visual"
+		],
+		"PrimaryModality": "visual",
 		"Environment": "laboratory"
 	}
 }

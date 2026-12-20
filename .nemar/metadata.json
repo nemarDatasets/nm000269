@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BigP3BCI Study A — P300 BCI EEG dataset (13 healthy subjects, Mainsah et al. 2025)",
-  "description": "A derivative P300 brain-computer interface dataset containing 32-channel EEG recordings from 13 healthy subjects performing a visual speller task with a 6x6 checkerboard stimulus paradigm. It is Study A of the BigP3BCI collection and was processed with the MOABB framework. Target and non-target events are annotated with HED 8.4.0 for binary classification.",
-  "methods_description": "EEG was acquired with a g.USBamp amplifier (g.tec) using 32 channels in a standard 10-20 montage, sampled at 256 Hz with a 60 Hz notch filter. Subjects completed a visual P300 speller task with row-column and random presentation modes. Epochs spanned 0 to 1.0 s post-stimulus.",
+  "description": "A derivative P300 brain-computer interface dataset containing 32-channel EEG recordings from 13 healthy participants, each completing one session of a visual speller task. The task used a 6x6 checkerboard stimulus paradigm, and events are labeled as target or non-target and annotated with HED 8.4.0. This is Study A of the BigP3BCI collection, converted to BIDS with the MOABB framework for machine-learning benchmarking.",
+  "methods_description": "EEG was recorded with a g.USBamp amplifier (g.tec) using 32 channels in a standard 10-20 montage, sampled at 256 Hz with a 60 Hz line-frequency notch. Participants performed a visual P300 speller with a 6x6 checkerboard paradigm using row-column and random presentation modes. Trials were epoched from 0 to 1.0 s post-stimulus with binary target/non-target labels.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -31,20 +31,13 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "visual speller"
+      "term": "speller"
     },
     {
       "term": "event-related potentials"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "term": "MOABB"
     }
   ],
   "related_identifiers": [
@@ -70,16 +63,19 @@
     "eeg"
   ],
   "sizes": [
-    "3.85 GB (780 files)"
+    "5.52 GB (1560 files)"
   ],
   "formats": [
     ".edf",
+    ".eeg",
     ".json",
     ".md",
     ".tsv",
     ".txt",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "00b9ed8b430cc6944207faf562336904a80f48e77e8a4de43e18082fd70c31d7"
+  "source_hash": "01911a3423e281b17720a46350bc822e6d3d746ac8046e36dcedea04ab209c9d"
 }
